@@ -1,5 +1,5 @@
 Welcome to the TIL wiki!
 
-1.
-2.
-3.
+## 1
+## 2
+## 3
